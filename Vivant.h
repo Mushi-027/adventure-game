@@ -6,22 +6,24 @@
 class Vivant {
 protected: 
     std::string m_nom ;
-    int pvMax ;
-    int pvActuel ;
+    int m_pvMax ;
+    int m_pvActuel ;
 
 public: 
-    // constructeur
-    Vivant(const std::string& nom, int pvMax = 20 ; int pvActuel = 20) ;
+    // constructeur et destructeur
+    Vivant(const std::string& nom, int pvMax, int pvActuel) ;
+    ~Vivant() ;
 
     // méthode virtuelle pure
-    virtual bool estGentil() = 0 ; // méthode virtuelle pure
+    virtual bool estGentil() const = 0 ;
 
     // setteurs
-    void setPvMaxEtActuel(int pv);
+    void setPvMax(int pvMax) ;
+    void setPvActuel(int pvActuel) ;
     
     // getteurs + affichage
     std::string getNom() const ;
-    virtual void afficher() const ;
-};
+    virtual void afficher() const ; // /!\ le mot-clef "virtual" ne s'écrit que dans le .h
+} ;
 
 #endif
