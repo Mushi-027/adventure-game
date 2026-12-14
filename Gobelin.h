@@ -10,7 +10,7 @@ protected:
 public: 
     // constructeur et destructeur
     Gobelin(const std::string& nom, int pvMax, int pvActuel, int degat) ;
-    ~Gobelin() ;
+    ~Gobelin() override ;
 
     // méthode virtuelle pure redéfinie
     bool estGentil() const ;

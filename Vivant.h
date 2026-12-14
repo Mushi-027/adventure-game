@@ -12,7 +12,7 @@ protected:
 public: 
     // constructeur et destructeur
     Vivant(const std::string& nom, int pvMax, int pvActuel) ;
-    ~Vivant() ;
+    virtual ~Vivant() ;
 
     // méthode virtuelle pure
     virtual bool estGentil() const = 0 ;

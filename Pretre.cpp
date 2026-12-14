@@ -3,7 +3,7 @@
 
 // constructeur et destructeur
 Pretre::Pretre(const std::string& nom, int pvMax, int pvActuel, const Arme& arme, int soin):
-    Pretre(nom, pvMax, pvActuel, arme), m_soin(soin){
+    Humain(nom, pvMax, pvActuel, arme), m_soin(soin){
     }
 Pretre::~Pretre(){
 }

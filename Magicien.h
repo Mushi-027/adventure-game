@@ -1,7 +1,6 @@
 #ifndef Magicien_h
 #define Magicien_h
 
-#include <string>
 #include "Humain.h"
 
 class Magicien : public Humain {
@@ -11,7 +10,7 @@ protected:
 public:
     // constructeur et destructeur
     Magicien(const std::string& nom, int pvMax, int pvActuel, const Arme& arme, int magie);
-    ~Magicien();
+    ~Magicien() override;
     
     // méthode
     bool aUnSort() const;
