@@ -2,9 +2,10 @@
 #include <iostream>
 
 // constructeur et destructeur
-Arme::Arme(const std::string& nom, int degat) :
-        m_nom(nom), m_degat(5) {
+Arme::Arme(const std::string& nom, int degat, int esquive) :
+        m_nom(nom), m_degat(5), m_esquive(25) {
     setDegat(degat) ;
+    setEsquive(esquive) ;
     std::cout << "  + Arme \"" << m_nom << "\" ; \n" ;
 }
 Arme::~Arme() {
@@ -18,10 +19,21 @@ void Arme::setDegat(int degat) {
     }
     else m_degat = degat ;
 }
+void Arme::setEsquive(int esquive) {
+    if (esquive < 0 || esquive > 100) {
+        std::cerr << "valeur d'esquive erronée ("<<esquive<<"), initialisation à 25 \n" ;
+    }
+}
 
 //getteurs + affichage
 std::string Arme::getNom() const {
     return m_nom ;
+}
+int Arme::getDegat() const {
+    return m_degat ;
+}
+int Arme::getEsquive() const {
+    return m_esquive ;
 }
 void Arme::afficher() const {
     std::cout << "Arme : " << m_nom << ", Dégats : " << m_degat << "\n" ;
