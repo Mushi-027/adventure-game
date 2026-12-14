@@ -12,7 +12,7 @@ Voleur::~Voleur(){
 
 // méthode
 bool Voleur::aUnSort() const {
-    return true;
+    return false;
 }
 
 // affichage
