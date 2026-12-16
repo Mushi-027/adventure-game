@@ -19,10 +19,10 @@ bool Gobelin::estGentil() const {
 // setteurs
 void Gobelin::setDegat(int degat) {
     if (degat < 0) {
-        std::cerr << "degat inférieur à 0 ("<<degat<<"), intialisation à 3 \n" ;
+        std::cerr << "degat inferieur à 0 ("<<degat<<"), intialisation à 3 \n" ;
     }
     else if (degat > 5) {
-        std::cerr << "pvActuel supérieur à 5 ("<<degat<<"), intialisation à 3 \n" ;
+        std::cerr << "pvActuel superieur à 5 ("<<degat<<"), intialisation à 3 \n" ;
     }
     else m_degat = degat ;
 }
@@ -31,5 +31,5 @@ void Gobelin::setDegat(int degat) {
 // getteurs + affichage
 void Gobelin::afficher() const {
     Vivant::afficher();
-    std::cout << " |-> Dégat : " << m_degat << "\n" ;
+    std::cout << "Degat : " << m_degat << " ; \n" ;
 }

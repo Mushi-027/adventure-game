@@ -18,14 +18,16 @@ Vivant::~Vivant() {
 // setteurs
 void Vivant::setPvMax(int pvMax){
     if (pvMax < 1) {
-        std::cerr << "pvMax inférieur à 1 ("<<pvMax<<"), initialisation à 20 \n" ;
+        std::cerr << "pvMax inferieur à 1 ("<<pvMax<<"), initialisation à 20 \n" ;
     }
     else m_pvMax = pvMax ;
 }
 void Vivant::setPvActuel(int pvActuel){
-    if (pvActuel < 0) {
-        std::cerr << "pvActuel inférieur à 0 ("<<pvActuel<<"), intialisation à 20 \n" ;
+    if (pvActuel < 0 || pvActuel > m_pvMax) {
+        std::cerr << "pvActuel inferieur à 0 ("<<pvActuel<<"), intialisation egale à m_pvMax \n" ;
+        m_pvActuel = m_pvMax ;
     }
+    else m_pvActuel = pvActuel ;
  }
 
  //getteurs + affichage
@@ -34,5 +36,5 @@ void Vivant::setPvActuel(int pvActuel){
  }
 void Vivant::afficher() const { // /!\ le mot-clef "virtual" ne s'écrit que dans le .h
     std::cout << "Nom : " << m_nom << ", PV Max : " << m_pvMax <<
-        ", PV actuels : " << m_pvActuel << "\n" ;
+        ", PV actuels : " << m_pvActuel << " ; " ;
 }

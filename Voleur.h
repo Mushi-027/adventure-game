@@ -16,7 +16,7 @@ public:
     bool aUnSort() const;
 
     // affichage
-    void afficher() const;
+    void afficher() const override;
 };
 
 #endif

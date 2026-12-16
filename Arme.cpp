@@ -15,14 +15,15 @@ Arme::~Arme() {
 // setteurs
 void Arme::setDegat(int degat) {
     if (degat < 1) {
-        std::cerr << "degat inférieur à 1 ("<<degat<<"), initialisation à 5 \n" ;
+        std::cerr << "degat inferieur à 1 ("<<degat<<"), initialisation à 5 \n" ;
     }
     else m_degat = degat ;
 }
 void Arme::setEsquive(int esquive) {
     if (esquive < 0 || esquive > 100) {
-        std::cerr << "valeur d'esquive erronée ("<<esquive<<"), initialisation à 25 \n" ;
+        std::cerr << "valeur d'esquive erronee ("<<esquive<<"), initialisation à 25 \n" ;
     }
+    else m_esquive = esquive ;
 }
 
 //getteurs + affichage
@@ -36,5 +37,5 @@ int Arme::getEsquive() const {
     return m_esquive ;
 }
 void Arme::afficher() const {
-    std::cout << "Arme : " << m_nom << ", Dégats : " << m_degat << "\n" ;
+    std::cout << "Arme : " << m_nom << ", Degats : " << m_degat << ", Taux d'esquive : " << m_esquive << " ; " ;
 }
